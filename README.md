@@ -30,29 +30,40 @@
 
 ---
 
-## ⚡ Tech Stack
+## 🛠️ Tech Stack & Technical Skills
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,ts,html,css"/>
-</p>
+### 💻 Programming Languages
 
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,html,css"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,ts,python,html,css&theme=dark](https://skillicons.dev/icons?i=java,js,ts,python,html,css\&theme=dark)"/>
+\</p>
 
-### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
-</p>
+### 🎨 Frontend & Mobile Development
 
-### Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,postman,vscode"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,reactnative,redux,tailwind,javafx&theme=dark](https://skillicons.dev/icons?i=react,reactnative,redux,tailwind,javafx\&theme=dark)"/>
+\</p>
 
----
+### ⚙️ Backend Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=spring,nodejs,express,fastapi&theme=dark](https://skillicons.dev/icons?i=spring,nodejs,express,fastapi\&theme=dark)"/> \</p>
+
+### 🗄️ Database & ORM
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,firebase\&theme=dark)"/> \</p>
+
+### 🔐 Authentication & APIs
+
+\<p>   \<img src="[https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/REST%20API-8B5CF6?style=for-the-badge](https://img.shields.io/badge/REST%20API-8B5CF6?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=for-the-badge&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge\&logo=socketdotio\&logoColor=white)"/> \</p>
+
+### 🧰 Tools & Development Environment
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,idea,androidstudio,visualstudio&theme=dark](https://skillicons.dev/icons?i=git,github,postman,vscode,idea,androidstudio,visualstudio\&theme=dark)"/> \</p>
+
+### 📊 Data Science & Other Technologies
+
+\<p>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge\&logo=leaflet\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge\&logo=openstreetmap\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white](https://img.shields.io/badge/Expo-000020?style=for-the-badge\&logo=expo\&logoColor=white)"/> \</p>
+
 
 ## 🚀 Featured Projects
 
