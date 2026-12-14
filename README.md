@@ -101,6 +101,37 @@ A learning management application designed to manage students, teachers and educ
   <img src="https://img.shields.io/badge/View%20Project-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+
+
+### 📚 2. Bookora – Mobile Book Review Application
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/NativeWind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+</p>
+
+A modern cross-platform mobile application developed using React Native and Expo. Bookora allows users to discover books, manage their favourite collections and share book reviews.
+
+**Key Features:**
+- 🔐 User authentication and Google Sign-In
+- 👥 Role-based authentication and access control
+- 📚 Book discovery and management
+- ❤️ Add and manage favourite books
+- ⭐ Share and manage book reviews
+- 🛡️ Admin dashboard and user management
+- ☁️ Firebase Authentication and Cloud Firestore integration
+
+**Technologies Used:** React Native, Expo, TypeScript, Firebase Authentication, Cloud Firestore, NativeWind.
+
+<p align="center">
+  <a href="https://github.com/51241636/Bookora">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
 ---
 
 ## 📊 GitHub Analytics
