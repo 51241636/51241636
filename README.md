@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="githubBannner.png" width="100%" />
+  <img src="githubNewBannner.png" width="100%" />
 </p>
 
 # 💜 PASINDU INDUVARA SEPALA
